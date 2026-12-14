@@ -1,0 +1,14 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+    <ResponsivePopover id="certPopover" title="My Certifications"
+        placement="Auto" contentWidth="24rem" contentHeight="20rem">
+        <List items="{cert>/certifications}">
+            <StandardListItem
+                title="{cert>name}"
+                description="{cert>issuer} · {cert>date}"
+                icon="{= ${cert>badge} || 'sap-icon://badge' }"
+                iconInset="false"
+                type="Active"
+                press="onCertificationSelect" />
+        </List>
+    </ResponsivePopover>
+</core:FragmentDefinition>

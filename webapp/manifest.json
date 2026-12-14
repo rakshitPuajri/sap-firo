@@ -117,6 +117,10 @@
 				"type": "sap.ui.model.json.JSONModel",
 				"uri": "model/cv.json"
 			},
+			"cert": {
+				"type": "sap.ui.model.json.JSONModel",
+				"uri": "model/certifications.json"
+			},
 			"i18n": {
 				"type": "sap.ui.model.resource.ResourceModel",
 				"settings": {

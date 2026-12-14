@@ -1,0 +1,16 @@
+{
+    "certifications": [
+        {
+            "name": " SAP Integration Developer",
+            "issuer": "SAP", "date": "2026-12",
+            "description": "Cloud Integration and API Management.",
+             "url": "https://badger.learning.sap.com/verify/xovir-hifag-vilah-kutad-pufyn"
+           
+        },
+        {
+                "name": "SAP Certified Associate - Back-End Developer - ABAP Cloud",
+                "issuer": "SAP", 
+                "description": "ABAP Cloud, RAP and CDS.", "badge": "", "url": ""
+            }
+    ]
+}

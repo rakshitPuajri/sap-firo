@@ -59,7 +59,7 @@
         <tnt:ToolHeaderUtilitySeparator />
         <OverflowToolbarButton icon="sap-icon://grid" type="Transparent" text="My Products"
             tooltip="My Products" />
-        
+
     </tnt:ToolHeader>
     <Shell>
         <App>
@@ -85,6 +85,12 @@
                         </content>
                         <VBox>
                             <GenericTile
+                                header="Certifications"
+                                subheader="SAP Certification"
+                                mode="LineMode"
+                                press="onCertificationsPress"
+                                class="sapUiSmallMarginBegin sapUiTinyMarginBottom" />
+                            <GenericTile
                                 header="Linkedin"
                                 subheader="Rakshit Pujari"
                                 mode="LineMode"
@@ -95,11 +101,6 @@
                                 mode="LineMode"
                                 press="onBlog"
                                 class="sapUiSmallMarginBegin sapUiTinyMarginBottom" />
-                            <GenericTile
-                                header="GitHub"
-                                mode="LineMode"
-                                press="ongithub"
-                                class=" sapUiSmallMarginBegin sapUiTinyMarginBottom" />
                         </VBox>
                     </Panel>
                 </content>
@@ -112,7 +113,8 @@
                                 class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout"
                                 header="Display Materials"
                                 subheader="Material Details" press="onMaterialpp">
-                                <TileContent footer="App loads the data from PostgressDB via an API call">
+                                <TileContent
+                                    footer="App loads the data from PostgressDB via an API call">
                                     <ImageContent src="sap-icon://home-share" />
                                 </TileContent>
                             </GenericTile>
