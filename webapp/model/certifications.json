@@ -1,10 +1,11 @@
 {
     "certifications": [
         {
-            "name": " SAP Integration Developer",
+            "name": " SAP Certified - Integration Developer",
             "issuer": "SAP", "date": "2026-12",
+            "Practicle Test": "C_CPI_2601",
             "description": "Cloud Integration and API Management.",
-             "url": "https://badger.learning.sap.com/verify/xovir-hifag-vilah-kutad-pufyn"
+             "url": "https://www.credly.com/earner/earned/badge/c1445384-d8a6-4031-b02a-a6ba4ea3a069"
            
         },
         {
